@@ -1,0 +1,10 @@
+steamcharts.csv
+TA-10_sir_hype_game_steam_rk4.ipynb
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.git/
+.gitignore
+requirements-notebook.txt
