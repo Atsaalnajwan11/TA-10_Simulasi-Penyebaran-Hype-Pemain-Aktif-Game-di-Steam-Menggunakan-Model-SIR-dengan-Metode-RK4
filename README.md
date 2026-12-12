@@ -11,7 +11,7 @@ Proyek ini berisi implementasi **Tugas Akhir 10 (TA-10)** Mata Praktikum **Pemod
    - Implementasi manual `rk4_solver` (*from scratch*, tanpa `scipy.integrate`)
    - Parameter tuning manual (*Trial & Error*) dan otomatis (`Grid Search` + `scipy.optimize.curve_fit`)
    - Plot overlay (Scatter data aktual vs Line simulasi RK4), dinamika kompartemen $S, I, R$, analisis error (RMSE, MAE, MAPE, $R^2$), serta interpretasi parameter.
-2. `app.py` & `pyproject.toml` — Aplikasi web **Flask** interaktif (siap lokal maupun *zero-config deploy* di **Vercel**).
+2. `app.py`, `api/index.py`, & `vercel.json` — Aplikasi web **Flask** interaktif (siap lokal maupun deploy di **Vercel**).
 3. `data/steam_games.json.gz` — Dataset ringkas terkompresi (6.566 game Steam) untuk runtime serverless Vercel yang cepat dan ringan.
 4. `steamcharts.csv` — Dataset historis mentah untuk kebutuhan notebook lokal.
 5. `.vercelignore` & `requirements.txt` — Konfigurasi dependensi ringan untuk Vercel.
@@ -37,6 +37,6 @@ vercel --prod
 ```
 
 ### Opsi 2: Via GitHub + Dashboard Vercel
-1. Push seluruh perubahan ke GitHub (pastikan `app.py`, `pyproject.toml`, `requirements.txt`, `.vercelignore`, `data/steam_games.json.gz`, `templates/`, dan `static/` ikut ter-commit, serta `vercel.json` dan `api/` sudah terhapus).
+1. Push seluruh perubahan ke GitHub (pastikan `app.py`, `api/index.py`, `vercel.json`, `requirements.txt`, `.vercelignore`, `data/steam_games.json.gz`, `templates/`, dan `static/` ikut ter-commit, serta tidak ada `pyproject.toml`).
 2. Buka **vercel.com → Add New Project → Import Repository** (atau klik **Redeploy** jika project sudah ada).
-3. Vercel akan otomatis mendeteksi **Flask** (`app.py`) tanpa perlu *rewrite* manual.
+3. Framework Preset biarkan **Other**, lalu klik **Deploy**.

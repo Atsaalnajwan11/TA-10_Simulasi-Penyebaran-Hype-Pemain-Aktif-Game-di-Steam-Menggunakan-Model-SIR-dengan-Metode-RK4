@@ -295,6 +295,7 @@ def build_card_summary(game_name):
 # 3. ROUTES HALAMAN & API
 # ==============================================================================
 @app.route("/")
+@app.route("/api/index")
 def index():
     return render_template("index.html")
 
